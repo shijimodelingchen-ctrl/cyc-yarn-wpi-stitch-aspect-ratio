@@ -1,0 +1,8 @@
+preset,cyc_category,stitches_per_10cm,rows_per_10cm,stitch_width_mm,stitch_height_mm,height_to_width_ratio,width_to_height_ratio,square_grid_vertical_squash_pct,square_20x20_width_cm,square_20x20_height_cm,rows_for_20st_visual_square
+CYC 1 Fingering,1,28,36,3.57,2.78,0.7778,1.2857,22.22,7.14,5.56,26
+CYC 2 Sport,2,24,32,4.17,3.13,0.75,1.3333,25,8.33,6.25,27
+CYC 3 DK,3,22,30,4.55,3.33,0.7333,1.3636,26.67,9.09,6.67,27
+CYC 4 Worsted (Classic 5:7),4,20,28,5,3.57,0.7143,1.4,28.57,10,7.14,28
+CYC 4 Aran,4,18,24,5.56,4.17,0.75,1.3333,25,11.11,8.33,27
+CYC 5 Bulky,5,14,20,7.14,5,0.7,1.4286,30,14.29,10,29
+CYC 6 Super Bulky,6,9,12,11.11,8.33,0.75,1.3333,25,22.22,16.67,27

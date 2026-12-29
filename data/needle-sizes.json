@@ -1,0 +1,371 @@
+[
+  {
+    "mm": 1.5,
+    "inches": "0.06",
+    "us": "000",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "",
+    "note": ""
+  },
+  {
+    "mm": 1.75,
+    "inches": "0.07",
+    "us": "00",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "",
+    "note": ""
+  },
+  {
+    "mm": 2,
+    "inches": "0.08",
+    "us": "0",
+    "us_brand_half_size": false,
+    "uk_canada_old": "14",
+    "japan": "",
+    "note": ""
+  },
+  {
+    "mm": 2.1,
+    "inches": "0.08",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "0",
+    "note": "Tulip labels its Japanese 0 as 2 mm."
+  },
+  {
+    "mm": 2.25,
+    "inches": "0.09",
+    "us": "1",
+    "us_brand_half_size": false,
+    "uk_canada_old": "13",
+    "japan": "",
+    "note": ""
+  },
+  {
+    "mm": 2.4,
+    "inches": "0.09",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "1",
+    "note": "Tulip labels its Japanese 1 as 2.5 mm."
+  },
+  {
+    "mm": 2.5,
+    "inches": "0.10",
+    "us": "1½",
+    "us_brand_half_size": true,
+    "uk_canada_old": "",
+    "japan": "",
+    "note": ""
+  },
+  {
+    "mm": 2.7,
+    "inches": "0.11",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "2",
+    "note": "Tulip labels its Japanese 2 as 2.75 mm."
+  },
+  {
+    "mm": 2.75,
+    "inches": "0.11",
+    "us": "2",
+    "us_brand_half_size": false,
+    "uk_canada_old": "12",
+    "japan": "",
+    "note": ""
+  },
+  {
+    "mm": 3,
+    "inches": "0.12",
+    "us": "2½",
+    "us_brand_half_size": true,
+    "uk_canada_old": "11",
+    "japan": "3",
+    "note": ""
+  },
+  {
+    "mm": 3.25,
+    "inches": "0.13",
+    "us": "3",
+    "us_brand_half_size": false,
+    "uk_canada_old": "10",
+    "japan": "",
+    "note": "The Craft Yarn Council also lists 3.125 mm as US 3."
+  },
+  {
+    "mm": 3.3,
+    "inches": "0.13",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "4",
+    "note": ""
+  },
+  {
+    "mm": 3.5,
+    "inches": "0.14",
+    "us": "4",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "",
+    "note": ""
+  },
+  {
+    "mm": 3.6,
+    "inches": "0.14",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "5",
+    "note": ""
+  },
+  {
+    "mm": 3.75,
+    "inches": "0.15",
+    "us": "5",
+    "us_brand_half_size": false,
+    "uk_canada_old": "9",
+    "japan": "",
+    "note": ""
+  },
+  {
+    "mm": 3.9,
+    "inches": "0.15",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "6",
+    "note": ""
+  },
+  {
+    "mm": 4,
+    "inches": "0.16",
+    "us": "6",
+    "us_brand_half_size": false,
+    "uk_canada_old": "8",
+    "japan": "",
+    "note": "The Craft Yarn Council also lists 4.25 mm as US 6."
+  },
+  {
+    "mm": 4.2,
+    "inches": "0.17",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "7",
+    "note": ""
+  },
+  {
+    "mm": 4.5,
+    "inches": "0.18",
+    "us": "7",
+    "us_brand_half_size": false,
+    "uk_canada_old": "7",
+    "japan": "8",
+    "note": ""
+  },
+  {
+    "mm": 4.8,
+    "inches": "0.19",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "9",
+    "note": ""
+  },
+  {
+    "mm": 5,
+    "inches": "0.20",
+    "us": "8",
+    "us_brand_half_size": false,
+    "uk_canada_old": "6",
+    "japan": "",
+    "note": ""
+  },
+  {
+    "mm": 5.1,
+    "inches": "0.20",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "10",
+    "note": ""
+  },
+  {
+    "mm": 5.4,
+    "inches": "0.21",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "11",
+    "note": ""
+  },
+  {
+    "mm": 5.5,
+    "inches": "0.22",
+    "us": "9",
+    "us_brand_half_size": false,
+    "uk_canada_old": "5",
+    "japan": "",
+    "note": "The Craft Yarn Council also lists 5.25 mm as US 9."
+  },
+  {
+    "mm": 5.7,
+    "inches": "0.22",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "12",
+    "note": ""
+  },
+  {
+    "mm": 6,
+    "inches": "0.24",
+    "us": "10",
+    "us_brand_half_size": false,
+    "uk_canada_old": "4",
+    "japan": "13",
+    "note": "The Craft Yarn Council also lists 5.75 mm as US 10."
+  },
+  {
+    "mm": 6.3,
+    "inches": "0.25",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "14",
+    "note": ""
+  },
+  {
+    "mm": 6.5,
+    "inches": "0.26",
+    "us": "10½",
+    "us_brand_half_size": false,
+    "uk_canada_old": "3",
+    "japan": "",
+    "note": ""
+  },
+  {
+    "mm": 6.6,
+    "inches": "0.26",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "15",
+    "note": ""
+  },
+  {
+    "mm": 7,
+    "inches": "0.28",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "2",
+    "japan": "7 mm",
+    "note": ""
+  },
+  {
+    "mm": 7.5,
+    "inches": "0.30",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "1",
+    "japan": "",
+    "note": ""
+  },
+  {
+    "mm": 8,
+    "inches": "0.31",
+    "us": "11",
+    "us_brand_half_size": false,
+    "uk_canada_old": "0",
+    "japan": "8 mm",
+    "note": ""
+  },
+  {
+    "mm": 9,
+    "inches": "0.35",
+    "us": "13",
+    "us_brand_half_size": false,
+    "uk_canada_old": "00",
+    "japan": "9 mm",
+    "note": ""
+  },
+  {
+    "mm": 10,
+    "inches": "0.39",
+    "us": "15",
+    "us_brand_half_size": false,
+    "uk_canada_old": "000",
+    "japan": "10 mm",
+    "note": ""
+  },
+  {
+    "mm": 12,
+    "inches": "0.47",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "12 mm",
+    "note": ""
+  },
+  {
+    "mm": 12.5,
+    "inches": "0.49",
+    "us": "17",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "",
+    "note": "The Craft Yarn Council also lists 12.75 mm as US 17."
+  },
+  {
+    "mm": 15,
+    "inches": "0.59",
+    "us": "19",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "15 mm",
+    "note": ""
+  },
+  {
+    "mm": 19,
+    "inches": "0.75",
+    "us": "35",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "",
+    "note": ""
+  },
+  {
+    "mm": 20,
+    "inches": "0.79",
+    "us": "",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "20 mm",
+    "note": ""
+  },
+  {
+    "mm": 25,
+    "inches": "0.98",
+    "us": "50",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "25 mm",
+    "note": ""
+  },
+  {
+    "mm": 35,
+    "inches": "1.38",
+    "us": "70",
+    "us_brand_half_size": false,
+    "uk_canada_old": "",
+    "japan": "",
+    "note": ""
+  }
+]

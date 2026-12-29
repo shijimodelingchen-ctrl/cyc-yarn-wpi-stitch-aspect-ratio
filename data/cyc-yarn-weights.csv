@@ -1,0 +1,9 @@
+category,name,us_names,uk_names,au_nz_names,stockinette_gauge_per_4in_10cm,needle_mm,needle_us,needle_min_mm,needle_max_mm,crochet_hook,meters_per_100g_min,meters_per_100g_max,yards_per_100g_min,yards_per_100g_max,wpi
+0,Lace,"Lace, light fingering, thread","1 ply, 2 ply",2 ply,33–40,1.5–2.25 mm,000–1,1.5,2.25,"Steel 1.4–1.6 mm, regular 2.25 mm (B-1)",600,,656,,18+
+1,Super Fine,"Fingering, sock, baby",4 ply,4 ply,27–32,2.25–3.25 mm,1–3,2.25,3.25,2.25–3.5 mm (B-1 to E-4),350,450,383,492,14
+2,Fine,"Sport, baby","5 ply, sport",5 ply,23–26,3.25–3.75 mm,3–5,3.25,3.75,3.5–4.5 mm (E-4 to 7),250,350,273,383,12
+3,Light,"DK, light worsted",DK (double knit),8 ply,21–24,3.75–4.5 mm,5–7,3.75,4.5,4.5–5.5 mm (7 to I-9),200,250,219,273,11
+4,Medium,"Worsted, aran, afghan",Aran,10 ply,16–20,4.5–5.5 mm,7–9,4.5,5.5,5.5–6.5 mm (I-9 to K-10½),120,200,131,219,8–9
+5,Bulky,"Chunky, craft, rug",Chunky,12 ply,12–15,5.5–8 mm,9–11,5.5,8,6.5–9 mm (K-10½ to M-13),100,130,109,142,7
+6,Super Bulky,"Super bulky, roving",Super chunky,14 ply,7–11,8–12.75 mm,11–17,8,12.75,9–15 mm (M-13 to Q),,100,,109,5–6
+7,Jumbo,"Jumbo, roving",—,—,6 or fewer,12.75 mm and larger,17 and larger,12.75,,15 mm and larger (Q and larger),,100,,109,4 or fewer

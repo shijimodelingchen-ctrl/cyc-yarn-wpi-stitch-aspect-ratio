@@ -1,0 +1,36 @@
+{
+  "name": "cyc-yarn-wpi-stitch-aspect-ratio",
+  "version": "1.0.0",
+  "description": "Open MIT dataset and zero-dependency ESM calculators for CYC 0-7 yarn weights (WPI and m/100g), US/Metric/Old UK/Japanese knitting needle sizes, and non-square 5:7 knitting stitch aspect ratio math.",
+  "type": "module",
+  "main": "./src/index.mjs",
+  "exports": {
+    ".": "./src/index.mjs",
+    "./data/cyc-yarn-weights.json": "./data/cyc-yarn-weights.json",
+    "./data/needle-sizes.json": "./data/needle-sizes.json",
+    "./data/stitch-aspect-benchmarks.json": "./data/stitch-aspect-benchmarks.json"
+  },
+  "scripts": {
+    "test": "node --test test/verify.test.mjs"
+  },
+  "keywords": [
+    "knitting",
+    "yarn-weight",
+    "cyc-standard",
+    "wpi",
+    "knitting-needles",
+    "needle-size-conversion",
+    "stitch-gauge",
+    "aspect-ratio",
+    "knitting-chart"
+  ],
+  "homepage": "https://knittingchart.com/yarn-weight-chart",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/shijimodelingchen-ctrl/cyc-yarn-wpi-stitch-aspect-ratio.git"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
